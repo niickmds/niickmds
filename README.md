@@ -1,6 +1,6 @@
 ![Nicolas Mariano — Análise e ciência de dados](assets/capa.png)
 
-<p align="center">Estudo Ciência da Computação na PUC-SP. Na área de pricing do Santander, usei SQL, Python e Power BI para automatizar análises e acompanhar indicadores. No meu TCC, treinei um modelo para identificar clickbait em manchetes em português.</p>
+<p align="center">Sou bacharel em Ciência da Computação pela PUC-SP. Na área de pricing do Santander, usei SQL, Python e Power BI para automatizar análises e acompanhar indicadores. No meu TCC, treinei um modelo para identificar clickbait em manchetes em português.</p>
 
 <h2 align="center">Tecnologias que uso</h2>
 
