@@ -1,22 +1,19 @@
-# Nicolas Mariano da Silva
+![Nicolas Mariano — Análise e ciência de dados](assets/capa.png)
 
-Trabalho com análise e ciência de dados em São Paulo. Minha experiência em pricing no Santander combina SQL e Databricks para estruturar bases, Python para investigar dados e Power BI para acompanhar indicadores.
+<p align="center">Estudo Ciência da Computação na PUC-SP. Na área de pricing do Santander, usei SQL, Python e Power BI para automatizar análises e acompanhar indicadores. No meu TCC, treinei um modelo para identificar clickbait em manchetes em português.</p>
 
-## Projetos
+<h2 align="center">Tecnologias que uso</h2>
 
-| Projeto | O que você encontra |
-| --- | --- |
-| [Random Forest com dados de ações](https://github.com/niickmds/randomforest-vega-datasets-pucsp) | Estudo em dupla com dados mensais de cinco empresas. Comparamos as estimativas de uma Random Forest com uma previsão simples que repete o preço do mês anterior, usando períodos distintos para treino e teste. |
-| [Segmentação de clientes](https://github.com/niickmds/ia-ml-cluster-segmentacao-clientes) | Análise exploratória e comparação de três métodos para identificar grupos de clientes — K-Means, clustering aglomerativo e DBSCAN. |
-| [Quando um modelo generaliza?](https://github.com/niickmds/ensaio-computacional-ia-generalizacao) | Experimentos em Python sobre memorização, generalização e o que acontece quando os dados mudam. |
-| [Felicidade por idade e país](https://github.com/niickmds/AtvAI_ML_Happiness) | Estudo acadêmico sobre como os indicadores de felicidade variam entre faixas etárias e países. |
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-355470?style=flat-square">
+  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-A73422?style=flat-square&amp;logo=databricks&amp;logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-275975?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007467?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+  <br>
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&amp;labelColor=F2C811&amp;color=705616">
+  <img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-2857AA?style=flat-square">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-216348?style=flat-square">
+</p>
 
-## Dados aplicados a pricing
-
-No Santander, automatizei a análise de solicitações de feirões, incluindo a validação dos dados e o cálculo do ponto de equilíbrio. O processamento caiu de mais de uma hora para 3–5 minutos por solicitação. Também desenvolvi mais de 15 dashboards em Power BI e estruturei um fluxo de previsão de alçadas com SQL, Databricks e Excel.
-
-## Processamento de linguagem natural
-
-No TCC de Ciência da Computação na PUC-SP, trabalhei com minha equipe na detecção de clickbait em manchetes brasileiras. Ajustei o BERTimbau para classificar títulos em português e integrei o modelo a uma extensão do Chrome via FastAPI. No teste com 1.466 manchetes, o modelo atingiu F1 de 0,9576 para a classe clickbait.
-
-[LinkedIn](https://www.linkedin.com/in/nicolas-mariano-da-silva)
+<p align="center"><a href="https://www.linkedin.com/in/nicolas-mariano-da-silva">LinkedIn</a></p>
