@@ -6,6 +6,7 @@ Trabalho com análise e ciência de dados em São Paulo. Minha experiência em p
 
 | Projeto | O que você encontra |
 | --- | --- |
+| [Random Forest com dados de ações](https://github.com/niickmds/randomforest-vega-datasets-pucsp) | Estudo em dupla com dados mensais de cinco empresas. Comparamos as estimativas de uma Random Forest com uma previsão simples que repete o preço do mês anterior, usando períodos distintos para treino e teste. |
 | [Segmentação de clientes](https://github.com/niickmds/ia-ml-cluster-segmentacao-clientes) | Análise exploratória e comparação de três métodos para identificar grupos de clientes — K-Means, clustering aglomerativo e DBSCAN. |
 | [Quando um modelo generaliza?](https://github.com/niickmds/ensaio-computacional-ia-generalizacao) | Experimentos em Python sobre memorização, generalização e o que acontece quando os dados mudam. |
 | [Felicidade por idade e país](https://github.com/niickmds/AtvAI_ML_Happiness) | Estudo acadêmico sobre como os indicadores de felicidade variam entre faixas etárias e países. |
