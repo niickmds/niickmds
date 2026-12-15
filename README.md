@@ -11,6 +11,8 @@
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-275975?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007467?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
   <br>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-805019?style=flat-square">
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-315782?style=flat-square">
   <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&amp;labelColor=F2C811&amp;color=705616">
   <img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-2857AA?style=flat-square">
   <img alt="Excel" src="https://img.shields.io/badge/Excel-216348?style=flat-square">
